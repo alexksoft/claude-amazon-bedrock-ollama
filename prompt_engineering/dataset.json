@@ -1,0 +1,18 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "goal": "Maintain energy for marathon training",
+      "restrictions": "Vegetarian, dairy allergy, strict budget"
+    },
+    "solution_criteria": [
+      "Excludes all dairy products",
+      "Excludes all meat and fish",
+      "Includes exactly three meals",
+      "Uses low-cost, common vegetarian ingredients"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "A vegetarian marathon runner with a dairy allergy and a strict budget constraint"
+  }
+]
